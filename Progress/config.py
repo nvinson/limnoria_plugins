@@ -28,6 +28,9 @@ Progress = conf.registerPlugin('Progress')
 # This is where your configuration variables (if any) should go.  For example:
 # conf.registerGlobalValue(Progress, 'someConfigVariableName',
 #     registry.Boolean(False, _("""Help for someConfigVariableName.""")))
-
+conf.registerGlobalValue(Progress, 'notificationChannels',
+    registry.SpaceSeparatedSetOfStrings([],
+    _("""Determines which channels receive scheduled and manual Gentoo tracker
+    progress reports.""")))
 
 # vim:set shiftwidth=4 tabstop=4 expandtab textwidth=79:
